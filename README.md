@@ -1,5 +1,7 @@
 # Keval Rathod
 
+**[View my live portfolio](https://kevalrathod.vercel.app/)** · [Portfolio source](https://github.com/Keval12-lab/keval-portfolio) · [LinkedIn](https://www.linkedin.com/in/keval-rathod-48479a236/)
+
 IT infrastructure and network support engineer based in Surat, India. I troubleshoot Windows endpoints, VPN connectivity and network equipment. I also build small applications for teams that need to keep accurate operational records.
 
 ## Field experience
@@ -17,5 +19,3 @@ IT infrastructure and network support engineer based in Surat, India. I troubles
 | [Contractor ledger demo](https://github.com/Keval12-lab/contractor-ledger-demo) | Calculating wages from attendance and advances, including half days |
 
 I’m currently developing my Linux, cloud automation and DevSecOps skills.
-
-[Portfolio](https://kevalrathod.vercel.app/) · [Portfolio source](https://github.com/Keval12-lab/keval-portfolio) · [Connect on LinkedIn](https://www.linkedin.com/in/keval-rathod-48479a236/)
